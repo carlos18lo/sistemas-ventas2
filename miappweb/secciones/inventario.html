@@ -1,0 +1,21 @@
+<h1>Inventario</h1>
+<form id="formInventario">
+  <label for="nombreProducto">Nombre del producto:</label><br>
+  <input type="text" id="nombreProducto" required><br><br>
+
+  <label for="stock">Cantidad en stock:</label><br>
+  <input type="number" id="stock" required><br><br>
+
+  <button type="submit">Agregar al inventario</button>
+</form>
+
+<h2>Lista de productos</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Stock</th>
+    </tr>
+  </thead>
+  <tbody id="tablaInventario"></tbody>
+</table>
